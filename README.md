@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:** | | **Reg. No.:** | |
+| Name:  |Asnin Libin W A | Reg. No.: |26004114 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date: |1/12/2026 |
 
 ---
 
@@ -54,11 +54,7 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 6. After tabulating all the readings, the load is brought to its initial position.
 7. The motor is switched off using DPST switch 1 after bringing all the rheostats to their initial positions.
 
-## CIRCUIT DIAGRAM
 
-*[ Insert the circuit diagram here ]*
-
-**Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
 
 ## SIMULATION USING VIRTUAL LAB (IIT ROORKEE)
 
@@ -66,63 +62,43 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### A. Open circuit test – simulation
 
-*[ Paste the Virtual Lab OCC simulation screenshot here ]*
+<img width="1920" height="1080" alt="Screenshot (18)" src="https://github.com/user-attachments/assets/af9e3de7-2c91-4f62-b36b-cc31ee762c84" />
 
-**Figure 2:** Virtual Lab simulation – open circuit test
 
 ### B. Load test – simulation
 
-*[ Paste the Virtual Lab load test simulation screenshot here ]*
+<img width="1675" height="753" alt="Screenshot (20)" src="https://github.com/user-attachments/assets/6f57b5a7-c99f-450f-ae4c-1e0412a836d5" />
 
-**Figure 3:** Virtual Lab simulation – load test
+
 
 ## TABULATION
 
 ### A. Open circuit test
 
-| S. No. | Field current If (A) | Generated EMF Eg (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+<img width="1536" height="1024" alt="Voltage and Current Data Table (1)" src="https://github.com/user-attachments/assets/02a47d78-ddac-47f3-bd03-ba41faa93993" />
+
+
 
 ### B. Load test
 
-| S. No. | Load current IL (A) | Load voltage VL (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+<img width="1199" height="1312" alt="ChatGPT Image Dec 1, 2026, 09_15_07 PM" src="https://github.com/user-attachments/assets/72edfb43-9e16-4621-b631-977335ce2227" />
 
-## FORMULA
 
-**Eg = VL + Ia Ra**, where **Ia = IL + If**
 
-Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature current (A); IL – load current (A); If – field current (A); Ra – armature resistance (Ω).
 
 ## MODEL GRAPH
 
 ### A. Open circuit characteristics (If vs Eg)
 
-*[ Paste / draw the OCC graph here ]*
-
-**Figure 4:** Open circuit characteristics
+ Open circuit characteristics
+ 
+<img width="747" height="370" alt="Screenshot (19)" src="https://github.com/user-attachments/assets/f9499146-cd2a-459e-82b5-cc2b11591975" />
 
 ### B. Load characteristics (IL vs VL)
 
-*[ Paste / draw the load characteristics graph here ]*
+Load characteristics
 
-**Figure 5:** Load characteristics
+<img width="1632" height="514" alt="Screenshot (21)" src="https://github.com/user-attachments/assets/bc631fb9-2544-495d-bdbc-7bc7a1a87464" />
 
 ## RESULT
 
