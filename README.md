@@ -55,6 +55,15 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 7. The motor is switched off using DPST switch 1 after bringing all the rheostats to their initial positions.
 
 ## CIRCUIT DIAGRAM
+Open circuit:
+
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/922be3d8-7a64-43e2-a7f4-331ec84c00c1" />
+
+
+Load circuit:
+
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/3d453fc6-3dfc-46ac-8a5e-a8e8ccf30a16" />
+
 
 
 
